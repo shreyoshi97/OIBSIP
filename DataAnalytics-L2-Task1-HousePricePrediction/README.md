@@ -10,25 +10,25 @@ The objective is to analyze housing data, identify factors influencing house pri
 
 ## Tools & Technologies
 
-Python
-Pandas
-NumPy
-Matplotlib
-Seaborn
-Scikit-learn
-Jupyter Notebook
+-Python
+-Pandas
+-NumPy
+-Matplotlib
+-Seaborn
+-Scikit-learn
+-Jupyter Notebook
 
 ## Key Analysis
 
-Data exploration and understanding
-Data cleaning and preprocessing
-Exploratory Data Analysis
-Feature selection
-Correlation analysis
-Regression model development
-House price prediction
-Model performance evaluation
-Visualization of actual and predicted prices
+-Data exploration and understanding
+-Data cleaning and preprocessing
+-Exploratory Data Analysis
+-Feature selection
+-Correlation analysis
+-Regression model development
+-House price prediction
+-Model performance evaluation
+-Visualization of actual and predicted prices
 
 ## Project File
 
